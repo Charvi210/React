@@ -1,0 +1,19 @@
+{
+  "name": "food-order-app",
+  "version": "1.0.0",
+  "description": "\"My First React App\"",
+  "scripts": {
+    "start": "parcel index.html",
+    "test": "jest"
+  },
+  "author": "chetan",
+  "license": "ISC",
+  "devDependencies": {
+    "parcel": "^2.15.4"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.0.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  }
+}
